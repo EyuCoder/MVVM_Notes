@@ -1,60 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Jotty</string>
-    <string name="add_new_note">add new note</string>
-    <string name="lorem_ipsum">What is Lorem Ipsum? Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry\'s standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.</string>
-    <string name="date_placeholder">Date: 02–08–2022</string>
-    <string name="favorite_notes">Favorite</string>
-    <string name="title">Title</string>
-    <string name="note">Note</string>
+
+    <!-- Notes list -->
+    <string name="notes">Notes</string>
+    <string name="new_note">New note</string>
+    <string name="untitled">Untitled</string>
     <string name="search">Search</string>
+    <string name="search_hint">Search notes</string>
+    <string name="close_search">Close search</string>
+    <string name="clear_search">Clear search</string>
     <string name="sort">Sort by</string>
-    <string name="date_created">Date created</string>
-    <string name="date_modified">Date modified</string>
-    <string name="delete_all_notes">Delete all notes</string>
+    <string name="sort_title">Title</string>
+    <string name="sort_created">Date created</string>
+    <string name="sort_modified">Date modified</string>
     <string name="pin_favorites">Pin favorites</string>
-    <string name="show_archived">Show archived</string>
-    <string name="save">save</string>
-    <string name="delete">delete</string>
-    <string name="about">About</string>
-
-    <string-array name="sortBy">
-        <item>Title</item>
-        <item>Date created</item>
-        <item>Date modified</item>
-    </string-array>
-
-    <string-array name="hex_colors">
-        <item>#FFFFFF</item>
-        <item>#E3E3FF</item>
-        <item>#DFF2FD</item>
-        <item>#E2FCE6</item>
-        <item>#FCFADE</item>
-        <item>#FFEEE2</item>
-        <item>#FFDBDB</item>
-    </string-array>
-
-
-    <string name="hello_blank_fragment">Hello blank fragment</string>
-    <string name="add_to_favorites">Add to favorites</string>
-    <string name="rate_this_app">Rate this app</string>
-    <string name="get_source_code">Get Source code</string>
-    <string name="Notes_desc">A simple and intuitive Notepad app for writing notes, memos, e-mails, messages, shopping lists and to-do lists.</string>
-    <string name="contact_me">contact me</string>
-    <string name="speech_to_text_button">speech to text button</string>
-    <!-- Preference Titles -->
-    <string name="messages_header">Messages</string>
-    <string name="sync_header">Sync</string>
-
-    <!-- Messages Preferences -->
-    <string name="signature_title">Your signature</string>
-    <string name="reply_title">Default reply action</string>
-
-    <!-- Sync Preferences -->
-    <string name="sync_title">Sync email periodically</string>
-    <string name="attachment_title">Download incoming attachments</string>
-    <string name="attachment_summary_on">Automatically download attachments for incoming emails
-    </string>
-    <string name="attachment_summary_off">Only download attachments when manually requested</string>
+    <string name="more_options">More options</string>
+    <string name="import_markdown">Import Markdown file</string>
+    <string name="delete_all_notes">Delete all notes</string>
+    <string name="delete_all_title">Delete all notes?</string>
+    <string name="delete_all_message">Every note is removed from this device. You can undo right after.</string>
     <string name="settings">Settings</string>
-    <string name="no_notes">No Notes matched your search</string>
+    <string name="about">About</string>
+    <string name="no_notes">No notes yet</string>
+    <string name="no_notes_hint">Tap the pencil to write your first one.</string>
+    <string name="no_matches">No notes match “%1$s”</string>
+    <string name="note_deleted">“%1$s” deleted</string>
+    <plurals name="notes_deleted">
+        <item quantity="one">%1$d note deleted</item>
+        <item quantity="other">%1$d notes deleted</item>
+    </plurals>
+    <string name="undo">Undo</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="import_failed">That file couldn’t be read as text.</string>
+    <string name="import_too_large">That file is too large to import.</string>
+
+    <!-- Editor -->
+    <string name="back">Back</string>
+    <string name="mode_edit">Edit</string>
+    <string name="mode_preview">Preview</string>
+    <string name="mode_split">Split</string>
+    <string name="title_hint">Title</string>
+    <string name="note_hint">Write in Markdown…</string>
+    <string name="nothing_to_preview">Nothing to preview yet. Switch to Edit and start writing.</string>
+    <string name="last_edited">Edited %1$s</string>
+    <plurals name="word_count">
+        <item quantity="one">%1$d word</item>
+        <item quantity="other">%1$d words</item>
+    </plurals>
+    <string name="add_to_favorites">Add to favorites</string>
+    <string name="remove_from_favorites">Remove from favorites</string>
+    <string name="share">Share</string>
+    <string name="export_markdown">Export as Markdown file</string>
+    <string name="exported">Note exported</string>
+    <string name="export_failed">The note couldn’t be exported.</string>
+    <string name="speak_now">Speak now</string>
+    <string name="speech_unavailable">This device has no speech recognition.</string>
+    <string name="link_failed">No app can open this link.</string>
+    <string name="copy_code">Copy code</string>
+    <string name="image_failed">Image couldn’t be loaded: %1$s</string>
+
+    <!-- Formatting toolbar -->
+    <string name="format_undo">Undo</string>
+    <string name="format_redo">Redo</string>
+    <string name="format_heading">Heading</string>
+    <string name="format_bold">Bold</string>
+    <string name="format_italic">Italic</string>
+    <string name="format_strikethrough">Strikethrough</string>
+    <string name="format_bullets">Bulleted list</string>
+    <string name="format_numbers">Numbered list</string>
+    <string name="format_tasks">Checklist</string>
+    <string name="format_indent">Indent list item</string>
+    <string name="format_outdent">Outdent list item</string>
+    <string name="format_quote">Quote</string>
+    <string name="format_code">Inline code</string>
+    <string name="format_code_block">Code block</string>
+    <string name="format_link">Link</string>
+    <string name="format_table">Table</string>
+    <string name="format_divider">Divider</string>
+    <string name="dictate">Dictate</string>
+    <string name="note_color">Note color</string>
+    <string name="color_white">White</string>
+    <string name="color_lavender">Lavender</string>
+    <string name="color_sky">Sky</string>
+    <string name="color_mint">Mint</string>
+    <string name="color_lemon">Lemon</string>
+    <string name="color_peach">Peach</string>
+    <string name="color_rose">Rose</string>
+
+    <!-- Settings -->
+    <string name="theme">Theme</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_system">Follow system</string>
+    <string name="layout">Layout</string>
+    <string name="layout_grid">Grid</string>
+    <string name="layout_list">List</string>
+
+    <!-- About -->
+    <string name="about_description">Write notes, memos, shopping lists and to-do lists in Markdown, by keyboard or by voice.</string>
+    <string name="version">Version %1$s (%2$d)</string>
+    <string name="get_source_code">Get source code</string>
+    <string name="rate_this_app">Rate this app</string>
+    <string name="contact_me">Contact me</string>
 </resources>

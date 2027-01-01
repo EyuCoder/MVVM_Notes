@@ -1,18 +1,38 @@
-# MVVM_Notes (Jotty : Take notes with your voice)
-A simple Notepad Android app ROOM, Navigation Component, MVVM, livedata, coroutines, safeargs ...
+# Jotty
+
+A Markdown notes app for Android. Write by keyboard or by voice, and switch between **Edit** and **Preview**.
 
 <a href="https://play.google.com/store/apps/details?id=com.codexo.notes" target="_blank">
 <img src="https://play.google.com/intl/en_us/badges/images/generic/en-play-badge.png" alt="Get it on Google Play" height="100"/></a>
 
-
 <p float="left">
-  <img src="screenshots/1.png" width="170" />
-  <img src="screenshots/2.png" width="170" /> 
-  <img src="screenshots/3.png" width="170" />
-  <img src="screenshots/4.png" width="170" />
-  <img src="screenshots/5.png" width="170" /> 
-  <img src="screenshots/6.png" width="170" />
+  <img src="screenshots/notes.png" width="200" />
+  <img src="screenshots/edit.png" width="200" />
+  <img src="screenshots/preview.png" width="200" />
 </p>
+<img src="screenshots/split.png" width="610" />
+
+## Features
+
+- Edit, Preview, and Split side by side on wide screens
+- Headings, lists, checklists, quotes, code, tables, links and images
+- Checkboxes you can tick in the preview
+- Formatting toolbar, undo and redo, and lists that continue when you press Enter
+- Saves as you type
+- Import and export `.md` files, and share notes
+- Search, sorting, pinned favorites, note colors, grid or list, light and dark themes
+
+## Build
+
+Kotlin, Jetpack Compose, Room, Hilt and commonmark-java. Needs JDK 17 and Android SDK 36.1.
+
+```bash
+./gradlew :app:assembleDebug            # build
+./gradlew :app:testDebugUnitTest        # unit tests
+./gradlew :app:connectedDebugAndroidTest # device tests
+```
+
+Debug builds install as `com.codexo.notes.debug`, next to the Play version.
 
 ## Contributors are Welcome!❤️
 if you'd like to help contribute to this project:
